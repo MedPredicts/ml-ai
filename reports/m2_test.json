@@ -1,0 +1,221 @@
+{
+  "module": "m2",
+  "protocolSha256": "598f6e52b5e876c233e416d2366113e1276b53e4cd65de7630718e76d2e64b1e",
+  "modelsSha256": "2e926f6b7185960f4855dd1a58b0998163d925811725e226a7cac2a6f18f7420",
+  "flow": {
+    "fasting subsample": 3996,
+    "fasted 8 to <24 h (weight > 0)": 3361,
+    "age >= 18": 3063,
+    "at least 2 SBP readings": 2961,
+    "all five inputs present": 2827
+  },
+  "metrics": {
+    "mean": {
+      "n": 2827,
+      "weighted_mae": 12.447714208444138,
+      "mae": 13.22661429410825,
+      "weighted_rmse": 16.263834212378022,
+      "weighted_bias": 1.1274889050031105,
+      "underestimated": 1285
+    },
+    "ridge": {
+      "n": 2827,
+      "weighted_mae": 10.91656172520408,
+      "mae": 11.953282577615948,
+      "weighted_rmse": 14.621671395674937,
+      "weighted_bias": 1.3317512872016195,
+      "underestimated": 1163
+    },
+    "hgb": {
+      "n": 2827,
+      "weighted_mae": 10.74871965584072,
+      "mae": 11.838293280045514,
+      "weighted_rmse": 14.550679541822866,
+      "weighted_bias": 1.1990924030879917,
+      "underestimated": 1187
+    },
+    "mlp": {
+      "n": 2827,
+      "weighted_mae": 10.905866545818093,
+      "mae": 12.057639292501884,
+      "weighted_rmse": 14.648041797868997,
+      "weighted_bias": 1.6972500540484632,
+      "underestimated": 1154
+    }
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 2026,
+    "weighted_mae_ci95": {
+      "mean": [
+        12.003837140162187,
+        12.902655757479442
+      ],
+      "ridge": [
+        10.507474798697782,
+        11.336082617583692
+      ],
+      "hgb": [
+        10.347005198042595,
+        11.16561658291404
+      ],
+      "mlp": [
+        10.484506661962943,
+        11.337969147366481
+      ]
+    },
+    "differences": {
+      "mlp - ridge": {
+        "estimate": -0.010695179385987075,
+        "ci95": [
+          -0.171974102617341,
+          0.14743918861835578
+        ]
+      },
+      "mlp - mean": {
+        "estimate": -1.5418476626260453,
+        "ci95": [
+          -1.9016100332996029,
+          -1.1920712253621453
+        ]
+      },
+      "mlp - hgb": {
+        "estimate": 0.1571468899773727,
+        "ci95": [
+          0.020505236437823714,
+          0.29416918601274444
+        ]
+      }
+    }
+  },
+  "rows_outside_training_domain": 3,
+  "groups": {
+    "SBP >= 150": {
+      "mlp": {
+        "n": 189,
+        "weighted_mae": 31.81805925041961,
+        "mae": 30.087335941227654,
+        "weighted_rmse": 35.10606760563753,
+        "weighted_bias": -31.81805925041961,
+        "underestimated": 189
+      },
+      "ridge": {
+        "n": 189,
+        "weighted_mae": 33.89815096592208,
+        "mae": 32.43869416712505,
+        "weighted_rmse": 36.67187412639518,
+        "weighted_bias": -33.89815096592208,
+        "underestimated": 189
+      }
+    },
+    "SBP < 150": {
+      "mlp": {
+        "n": 2638,
+        "weighted_mae": 9.786791184526288,
+        "mae": 10.765898327145868,
+        "weighted_rmse": 12.652894823648497,
+        "weighted_bias": 3.490756712986781,
+        "underestimated": 965
+      },
+      "ridge": {
+        "n": 2638,
+        "weighted_mae": 9.686746629011068,
+        "mae": 10.485601459186373,
+        "weighted_rmse": 12.380154958505813,
+        "weighted_bias": 3.217011056422961,
+        "underestimated": 974
+      }
+    },
+    "men": {
+      "mlp": {
+        "n": 1276,
+        "weighted_mae": 10.647021551753243,
+        "mae": 12.065106510530832,
+        "weighted_rmse": 14.288108694556216,
+        "weighted_bias": 1.534611057361391,
+        "underestimated": 536
+      },
+      "ridge": {
+        "n": 1276,
+        "weighted_mae": 10.813301206994154,
+        "mae": 12.125739125556033,
+        "weighted_rmse": 14.433214222985608,
+        "weighted_bias": 1.016049319804814,
+        "underestimated": 530
+      }
+    },
+    "women": {
+      "mlp": {
+        "n": 1551,
+        "weighted_mae": 11.16332483712461,
+        "mae": 12.051496049300768,
+        "weighted_rmse": 14.997480140341816,
+        "weighted_bias": 1.8590177495688571,
+        "underestimated": 618
+      },
+      "ridge": {
+        "n": 1551,
+        "weighted_mae": 11.019269048843078,
+        "mae": 11.811403431792897,
+        "weighted_rmse": 14.806739739673468,
+        "weighted_bias": 1.6457619536305226,
+        "underestimated": 633
+      }
+    },
+    "age 18-39": {
+      "mlp": {
+        "n": 741,
+        "weighted_mae": 7.994917795604603,
+        "mae": 8.13217403444165,
+        "weighted_rmse": 10.670967563951974,
+        "weighted_bias": -0.05413168519689695,
+        "underestimated": 358
+      },
+      "ridge": {
+        "n": 741,
+        "weighted_mae": 8.170989877485784,
+        "mae": 8.222117910453246,
+        "weighted_rmse": 10.957108850077008,
+        "weighted_bias": 0.17082826014406907,
+        "underestimated": 330
+      }
+    },
+    "age 40-59": {
+      "mlp": {
+        "n": 798,
+        "weighted_mae": 10.866084666937448,
+        "mae": 11.307425676332802,
+        "weighted_rmse": 14.417316125688533,
+        "weighted_bias": 1.839616737563079,
+        "underestimated": 316
+      },
+      "ridge": {
+        "n": 798,
+        "weighted_mae": 10.866943562061564,
+        "mae": 11.352702461653765,
+        "weighted_rmse": 14.279730581165333,
+        "weighted_bias": 2.2791187779451993,
+        "underestimated": 291
+      }
+    },
+    "age 60+": {
+      "mlp": {
+        "n": 1288,
+        "weighted_mae": 14.554008670173767,
+        "mae": 14.780807166667694,
+        "weighted_rmse": 18.616122491136565,
+        "weighted_bias": 3.7112530164165176,
+        "underestimated": 480
+      },
+      "ridge": {
+        "n": 1288,
+        "weighted_mae": 14.370604709565832,
+        "mae": 14.471959558132546,
+        "weighted_rmse": 18.455999034123792,
+        "weighted_bias": 1.738809487554268,
+        "underestimated": 542
+      }
+    }
+  },
+  "mlp_better_than_ridge": false
+}
