@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medpredict-ml"
+version = "0.3.0"
+description = "MedPredict: reproducible M1 and M2 experiments and ONNX export"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "numpy==2.3.5", "pandas==2.3.3", "pyreadstat==1.3.2", "scikit-learn==1.7.2",
+  "torch==2.9.1", "onnx==1.19.1", "onnxruntime==1.23.2", "joblib>=1.4",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+
+[project.scripts]
+medpredict = "medpredict_ml.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,10 @@
+# Raw NHANES files and row-level data never go to Git
+data/
+*.xpt
+*.joblib
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+artifacts/m1/
+lock.json
