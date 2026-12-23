@@ -1,0 +1,138 @@
+{
+  "module": "m1",
+  "protocolSha256": "24d4e7628e72a8f8d0845990e216311626db8ed44e34aa24434a3ba078491acc",
+  "flow": {
+    "all rows": 442,
+    "development": 354
+  },
+  "families": {
+    "mean": {
+      "selected": {},
+      "cv_weighted_mae": 66.74367608698648,
+      "grid": [
+        {
+          "params": {},
+          "cv_weighted_mae": 66.74367608698648
+        }
+      ]
+    },
+    "ridge": {
+      "selected": {
+        "alpha": 1
+      },
+      "cv_weighted_mae": 45.96665219892275,
+      "grid": [
+        {
+          "params": {
+            "alpha": 0.1
+          },
+          "cv_weighted_mae": 45.98258586335126
+        },
+        {
+          "params": {
+            "alpha": 1
+          },
+          "cv_weighted_mae": 45.96665219892275
+        },
+        {
+          "params": {
+            "alpha": 10
+          },
+          "cv_weighted_mae": 45.97738181262176
+        },
+        {
+          "params": {
+            "alpha": 100
+          },
+          "cv_weighted_mae": 46.88533200123132
+        }
+      ]
+    },
+    "hgb": {
+      "selected": {
+        "learning_rate": 0.05,
+        "max_iter": 100,
+        "max_leaf_nodes": 7
+      },
+      "cv_weighted_mae": 47.932051100469096,
+      "grid": [
+        {
+          "params": {
+            "learning_rate": 0.05,
+            "max_iter": 50,
+            "max_leaf_nodes": 7
+          },
+          "cv_weighted_mae": 48.53711651949265
+        },
+        {
+          "params": {
+            "learning_rate": 0.05,
+            "max_iter": 100,
+            "max_leaf_nodes": 7
+          },
+          "cv_weighted_mae": 47.932051100469096
+        }
+      ]
+    },
+    "mlp": {
+      "selected": {
+        "hidden": [
+          32,
+          16
+        ],
+        "weight_decay": 0.1,
+        "epochs": 60
+      },
+      "cv_weighted_mae": 45.95150916353039,
+      "grid": [
+        {
+          "params": {
+            "hidden": [
+              16
+            ],
+            "weight_decay": 0.01,
+            "epochs": 60
+          },
+          "cv_weighted_mae": 46.47870326426977
+        },
+        {
+          "params": {
+            "hidden": [
+              16
+            ],
+            "weight_decay": 0.1,
+            "epochs": 60
+          },
+          "cv_weighted_mae": 46.38157389047155
+        },
+        {
+          "params": {
+            "hidden": [
+              32,
+              16
+            ],
+            "weight_decay": 0.01,
+            "epochs": 60
+          },
+          "cv_weighted_mae": 46.086306077664446
+        },
+        {
+          "params": {
+            "hidden": [
+              32,
+              16
+            ],
+            "weight_decay": 0.1,
+            "epochs": 60
+          },
+          "cv_weighted_mae": 45.95150916353039
+        }
+      ]
+    }
+  },
+  "mlp_seed_check": {
+    "2026": 45.95150916353039,
+    "2027": 46.64355806763893,
+    "2028": 47.84715868423802
+  }
+}

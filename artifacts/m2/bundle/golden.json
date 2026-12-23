@@ -1,0 +1,252 @@
+{
+  "absoluteTolerance": 0.01,
+  "featureOrder": [
+    "age",
+    "sex",
+    "bmi",
+    "totalCholesterol",
+    "glucose"
+  ],
+  "cases": [
+    {
+      "input": {
+        "age": 71,
+        "sex": "male",
+        "bmi": 53.08,
+        "totalCholesterol": 6.45,
+        "glucose": 11.02
+      },
+      "expected": 139.93038250760827
+    },
+    {
+      "input": {
+        "age": 29,
+        "sex": "female",
+        "bmi": 36.83,
+        "totalCholesterol": 9.42,
+        "glucose": 22.51
+      },
+      "expected": 131.47508239698197
+    },
+    {
+      "input": {
+        "age": 63,
+        "sex": "male",
+        "bmi": 53.81,
+        "totalCholesterol": 4.9,
+        "glucose": 23.84
+      },
+      "expected": 146.62393104635817
+    },
+    {
+      "input": {
+        "age": 29,
+        "sex": "female",
+        "bmi": 69.04,
+        "totalCholesterol": 8.0,
+        "glucose": 19.24
+      },
+      "expected": 136.02952336266654
+    },
+    {
+      "input": {
+        "age": 25,
+        "sex": "male",
+        "bmi": 63.68,
+        "totalCholesterol": 6.28,
+        "glucose": 10.34
+      },
+      "expected": 123.22927939119693
+    },
+    {
+      "input": {
+        "age": 50,
+        "sex": "female",
+        "bmi": 32.43,
+        "totalCholesterol": 4.24,
+        "glucose": 14.36
+      },
+      "expected": 124.49057555822208
+    },
+    {
+      "input": {
+        "age": 23,
+        "sex": "male",
+        "bmi": 54.41,
+        "totalCholesterol": 2.28,
+        "glucose": 12.68
+      },
+      "expected": 114.76506444844848
+    },
+    {
+      "input": {
+        "age": 45,
+        "sex": "female",
+        "bmi": 37.41,
+        "totalCholesterol": 3.95,
+        "glucose": 15.84
+      },
+      "expected": 122.54486047168636
+    },
+    {
+      "input": {
+        "age": 38,
+        "sex": "male",
+        "bmi": 33.69,
+        "totalCholesterol": 4.08,
+        "glucose": 21.86
+      },
+      "expected": 123.01551612812375
+    },
+    {
+      "input": {
+        "age": 45,
+        "sex": "female",
+        "bmi": 62.06,
+        "totalCholesterol": 7.73,
+        "glucose": 10.48
+      },
+      "expected": 133.70623187623394
+    },
+    {
+      "input": {
+        "age": 47,
+        "sex": "male",
+        "bmi": 48.71,
+        "totalCholesterol": 6.13,
+        "glucose": 22.41
+      },
+      "expected": 141.23304038728656
+    },
+    {
+      "input": {
+        "age": 77,
+        "sex": "female",
+        "bmi": 34.8,
+        "totalCholesterol": 8.55,
+        "glucose": 9.8
+      },
+      "expected": 143.96273381144988
+    },
+    {
+      "input": {
+        "age": 22,
+        "sex": "male",
+        "bmi": 56.55,
+        "totalCholesterol": 4.25,
+        "glucose": 13.66
+      },
+      "expected": 117.59794030874647
+    },
+    {
+      "input": {
+        "age": 34,
+        "sex": "female",
+        "bmi": 49.66,
+        "totalCholesterol": 3.89,
+        "glucose": 18.78
+      },
+      "expected": 113.73902989801863
+    },
+    {
+      "input": {
+        "age": 79,
+        "sex": "male",
+        "bmi": 52.03,
+        "totalCholesterol": 5.58,
+        "glucose": 12.09
+      },
+      "expected": 141.1612265469159
+    },
+    {
+      "input": {
+        "age": 52,
+        "sex": "female",
+        "bmi": 44.81,
+        "totalCholesterol": 6.47,
+        "glucose": 17.58
+      },
+      "expected": 137.83646557359302
+    },
+    {
+      "input": {
+        "age": 68,
+        "sex": "male",
+        "bmi": 40.33,
+        "totalCholesterol": 2.18,
+        "glucose": 20.13
+      },
+      "expected": 133.0065575545283
+    },
+    {
+      "input": {
+        "age": 54,
+        "sex": "female",
+        "bmi": 46.21,
+        "totalCholesterol": 5.16,
+        "glucose": 13.8
+      },
+      "expected": 136.96856705861688
+    },
+    {
+      "input": {
+        "age": 37,
+        "sex": "male",
+        "bmi": 68.18,
+        "totalCholesterol": 11.24,
+        "glucose": 4.32
+      },
+      "expected": 138.91130474115164
+    },
+    {
+      "input": {
+        "age": 23,
+        "sex": "female",
+        "bmi": 37.02,
+        "totalCholesterol": 8.86,
+        "glucose": 9.81
+      },
+      "expected": 120.80630393158746
+    },
+    {
+      "input": {
+        "age": 41,
+        "sex": "male",
+        "bmi": 40.34,
+        "totalCholesterol": 9.27,
+        "glucose": 23.66
+      },
+      "expected": 141.06264169180048
+    },
+    {
+      "input": {
+        "age": 53,
+        "sex": "female",
+        "bmi": 67.25,
+        "totalCholesterol": 7.86,
+        "glucose": 6.5
+      },
+      "expected": 133.1030777320417
+    },
+    {
+      "input": {
+        "age": 24,
+        "sex": "male",
+        "bmi": 17.94,
+        "totalCholesterol": 4.89,
+        "glucose": 9.11
+      },
+      "expected": 119.03237896257288
+    },
+    {
+      "input": {
+        "age": 77,
+        "sex": "female",
+        "bmi": 54.9,
+        "totalCholesterol": 6.63,
+        "glucose": 5.05
+      },
+      "expected": 136.43283417336818
+    }
+  ]
+}

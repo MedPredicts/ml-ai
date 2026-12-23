@@ -1,0 +1,185 @@
+{
+  "module": "m2",
+  "protocolSha256": "598f6e52b5e876c233e416d2366113e1276b53e4cd65de7630718e76d2e64b1e",
+  "flow": {
+    "fasting subsample": 5090,
+    "fasted 8 to <24 h (weight > 0)": 4476,
+    "age >= 18": 3956,
+    "at least 2 SBP readings": 3593,
+    "all five inputs present": 3504
+  },
+  "families": {
+    "mean": {
+      "selected": {},
+      "cv_weighted_mae": 12.999994356810012,
+      "grid": [
+        {
+          "params": {},
+          "cv_weighted_mae": 12.999994356810012
+        }
+      ]
+    },
+    "ridge": {
+      "selected": {
+        "alpha": 0.1
+      },
+      "cv_weighted_mae": 11.213513730381283,
+      "grid": [
+        {
+          "params": {
+            "alpha": 0.1
+          },
+          "cv_weighted_mae": 11.213513730381283
+        },
+        {
+          "params": {
+            "alpha": 1
+          },
+          "cv_weighted_mae": 11.21356484407117
+        },
+        {
+          "params": {
+            "alpha": 10
+          },
+          "cv_weighted_mae": 11.214106635087619
+        },
+        {
+          "params": {
+            "alpha": 100
+          },
+          "cv_weighted_mae": 11.220895161642877
+        },
+        {
+          "params": {
+            "alpha": 1000
+          },
+          "cv_weighted_mae": 11.370248223950242
+        }
+      ]
+    },
+    "hgb": {
+      "selected": {
+        "learning_rate": 0.05,
+        "max_iter": 100,
+        "max_leaf_nodes": 7
+      },
+      "cv_weighted_mae": 11.191643452871881,
+      "grid": [
+        {
+          "params": {
+            "learning_rate": 0.05,
+            "max_iter": 100,
+            "max_leaf_nodes": 7
+          },
+          "cv_weighted_mae": 11.191643452871881
+        },
+        {
+          "params": {
+            "learning_rate": 0.05,
+            "max_iter": 200,
+            "max_leaf_nodes": 7
+          },
+          "cv_weighted_mae": 11.371135925175393
+        },
+        {
+          "params": {
+            "learning_rate": 0.05,
+            "max_iter": 100,
+            "max_leaf_nodes": 15
+          },
+          "cv_weighted_mae": 11.42142136092316
+        },
+        {
+          "params": {
+            "learning_rate": 0.05,
+            "max_iter": 200,
+            "max_leaf_nodes": 15
+          },
+          "cv_weighted_mae": 11.69218295115093
+        }
+      ]
+    },
+    "mlp": {
+      "selected": {
+        "hidden": [
+          32,
+          16
+        ],
+        "weight_decay": 0.01,
+        "epochs": 30
+      },
+      "cv_weighted_mae": 11.029340743250055,
+      "grid": [
+        {
+          "params": {
+            "hidden": [
+              16
+            ],
+            "weight_decay": 0.001,
+            "epochs": 60
+          },
+          "cv_weighted_mae": 11.057534241255057
+        },
+        {
+          "params": {
+            "hidden": [
+              16
+            ],
+            "weight_decay": 0.01,
+            "epochs": 60
+          },
+          "cv_weighted_mae": 11.056179200170272
+        },
+        {
+          "params": {
+            "hidden": [
+              32,
+              16
+            ],
+            "weight_decay": 0.001,
+            "epochs": 30
+          },
+          "cv_weighted_mae": 11.044990856764695
+        },
+        {
+          "params": {
+            "hidden": [
+              32,
+              16
+            ],
+            "weight_decay": 0.01,
+            "epochs": 30
+          },
+          "cv_weighted_mae": 11.029340743250055
+        },
+        {
+          "params": {
+            "hidden": [
+              32,
+              16
+            ],
+            "weight_decay": 0.001,
+            "epochs": 60
+          },
+          "cv_weighted_mae": 11.170460954449812
+        },
+        {
+          "params": {
+            "hidden": [
+              32,
+              16
+            ],
+            "weight_decay": 0.01,
+            "epochs": 60
+          },
+          "cv_weighted_mae": 11.15910870686217
+        }
+      ]
+    }
+  },
+  "mlp_seed_check": {
+    "2026": 11.029340743250055,
+    "2027": 11.095846207764803,
+    "2028": 11.087951950236388
+  }
+}

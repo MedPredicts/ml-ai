@@ -1,0 +1,27 @@
+{
+  "module": "m1",
+  "protocolVersion": "1.0",
+  "modelVersion": "MedPredict-Diabetes-mlp-v1",
+  "seed": 2026,
+  "extraSeeds": [2027, 2028],
+  "folds": 5,
+  "testFraction": 0.2,
+  "selectionMetric": "weighted_mae",
+  "primaryComparison": ["mlp", "ridge"],
+  "bootstrapReplicates": 2000,
+  "highTargetThreshold": null,
+  "grids": {
+    "mean": [{}],
+    "ridge": [{"alpha": 0.1}, {"alpha": 1}, {"alpha": 10}, {"alpha": 100}],
+    "hgb": [
+      {"learning_rate": 0.05, "max_iter": 50, "max_leaf_nodes": 7},
+      {"learning_rate": 0.05, "max_iter": 100, "max_leaf_nodes": 7}
+    ],
+    "mlp": [
+      {"hidden": [16], "weight_decay": 0.01, "epochs": 60},
+      {"hidden": [16], "weight_decay": 0.1, "epochs": 60},
+      {"hidden": [32, 16], "weight_decay": 0.01, "epochs": 60},
+      {"hidden": [32, 16], "weight_decay": 0.1, "epochs": 60}
+    ]
+  }
+}

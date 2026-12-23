@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "modelVersion": "MedPredict-SBP-mlp-v3",
+  "sha256": "8b4effb5b8c7e581be0883cfe0f06ef4949d3b455d1ee11576ec34a5cf060486",
+  "inputName": "features",
+  "outputName": "predictedValue",
+  "featureOrder": [
+    "age",
+    "sex",
+    "bmi",
+    "totalCholesterol",
+    "glucose"
+  ],
+  "sexEncoding": {
+    "male": 0,
+    "female": 1
+  },
+  "indicatorName": "Систолическое давление — оценка текущего значения",
+  "unit": "мм рт. ст.",
+  "decimalPlaces": 1,
+  "fields": [
+    {
+      "key": "age",
+      "label": "Возраст",
+      "type": "number",
+      "required": true,
+      "unit": "лет",
+      "min": 18.0,
+      "max": 80.0,
+      "integer": true
+    },
+    {
+      "key": "sex",
+      "label": "Пол",
+      "type": "select",
+      "required": true,
+      "options": [
+        {
+          "value": "male",
+          "label": "Мужской"
+        },
+        {
+          "value": "female",
+          "label": "Женский"
+        }
+      ]
+    },
+    {
+      "key": "bmi",
+      "label": "Индекс массы тела",
+      "type": "number",
+      "required": true,
+      "unit": "кг/м²",
+      "min": 15.4,
+      "max": 74.8
+    },
+    {
+      "key": "totalCholesterol",
+      "label": "Общий холестерин",
+      "type": "number",
+      "required": true,
+      "unit": "ммоль/л",
+      "min": 1.97,
+      "max": 11.53
+    },
+    {
+      "key": "glucose",
+      "label": "Глюкоза плазмы натощак",
+      "type": "number",
+      "required": true,
+      "unit": "ммоль/л",
+      "min": 2.61,
+      "max": 25.0
+    }
+  ],
+  "predictionType": "estimated_current_measurement",
+  "demo": false,
+  "disclaimer": "Исследовательская оценка текущего систолического давления. Не является измерением, диагнозом или прогнозом, не заменяет тонометр и не служит основанием для изменения лекарств. Модель обучена на данных NHANES (США); применимость к населению Казахстана не проверена.",
+  "protocolSha256": "598f6e52b5e876c233e416d2366113e1276b53e4cd65de7630718e76d2e64b1e",
+  "testMetrics": {
+    "n": 2827,
+    "weighted_mae": 10.905866545818093,
+    "mae": 12.057639292501884,
+    "weighted_rmse": 14.648041797868997,
+    "weighted_bias": 1.6972500540484632,
+    "underestimated": 1154
+  }
+}

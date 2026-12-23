@@ -1,0 +1,91 @@
+{
+  "module": "m1",
+  "protocolSha256": "24d4e7628e72a8f8d0845990e216311626db8ed44e34aa24434a3ba078491acc",
+  "modelsSha256": "61dd76f41bfb23da94e4f6d180b719efbbe9c51e99f3def552350723f97b46c7",
+  "flow": {
+    "all rows": 442,
+    "test": 88
+  },
+  "metrics": {
+    "mean": {
+      "n": 88,
+      "weighted_mae": 65.2096173600411,
+      "mae": 65.2096173600411,
+      "weighted_rmse": 75.09200391150324,
+      "weighted_bias": 16.0294042116076,
+      "underestimated": 31
+    },
+    "ridge": {
+      "n": 88,
+      "weighted_mae": 39.36106791654015,
+      "mae": 39.36106791654015,
+      "weighted_rmse": 49.182755023025706,
+      "weighted_bias": 9.482408680331712,
+      "underestimated": 37
+    },
+    "hgb": {
+      "n": 88,
+      "weighted_mae": 38.9842195049041,
+      "mae": 38.9842195049041,
+      "weighted_rmse": 49.93317263813435,
+      "weighted_bias": 10.645249454372502,
+      "underestimated": 30
+    },
+    "mlp": {
+      "n": 88,
+      "weighted_mae": 39.64857422773948,
+      "mae": 39.64857422773948,
+      "weighted_rmse": 51.07976091629327,
+      "weighted_bias": 10.4687382933489,
+      "underestimated": 37
+    }
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 2026,
+    "weighted_mae_ci95": {
+      "mean": [
+        57.105365626605035,
+        73.09276290446842
+      ],
+      "ridge": [
+        32.87482179088949,
+        45.94715152007926
+      ],
+      "hgb": [
+        32.41841494978196,
+        45.93048466068236
+      ],
+      "mlp": [
+        32.77629106686444,
+        46.647321644388214
+      ]
+    },
+    "differences": {
+      "mlp - ridge": {
+        "estimate": 0.2875063111993299,
+        "ci95": [
+          -2.889624366829449,
+          3.5055404860805637
+        ]
+      },
+      "mlp - mean": {
+        "estimate": -25.561043132301613,
+        "ci95": [
+          -35.51327148652934,
+          -15.19169899815385
+        ]
+      },
+      "mlp - hgb": {
+        "estimate": 0.6643547228353839,
+        "ci95": [
+          -3.7642806819618064,
+          5.133260791825955
+        ]
+      }
+    }
+  },
+  "rows_outside_training_domain": 5,
+  "groups": {},
+  "mlp_better_than_ridge": false
+}
