@@ -37,3 +37,13 @@ def test_m1_parts_do_not_overlap():
     assert len(development.y) + len(test.y) == 442
     rows = {tuple(row) for row in development.x}
     assert not any(tuple(row) in rows for row in test.x)
+
+
+def test_windows_apostrophe_in_a_label(nhanes, tmp_path):
+    # CDC labels can contain byte 0x92, which is not valid UTF-8.
+    content = (nhanes / "BMX_L.xpt").read_bytes()
+    position = content.index(b"BMXBMI") + 8  # the 40-byte label follows the 8-byte name
+    path = tmp_path / "BMX_L.xpt"
+    path.write_bytes(content[:position] + b"Person\x92s BMI".ljust(40) + content[position + 40:])
+    changed = data.read_xpt(path, ["BMXBMI"])
+    assert changed.equals(data.read_xpt(nhanes / "BMX_L.xpt", ["BMXBMI"]))

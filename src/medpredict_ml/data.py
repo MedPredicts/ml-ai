@@ -63,7 +63,7 @@ def download(data_dir: Path) -> None:
 def read_xpt(path: Path, columns: list[str]) -> pd.DataFrame:
     # pandas.read_sas turns a stored 0 into 5.4e-79, so a zero fasting weight looks positive.
     # That bug invalidated model v1. pyreadstat returns an exact 0.
-    frame, _ = pyreadstat.read_xport(str(path))
+    frame, _ = pyreadstat.read_xport(str(path), encoding="WINDOWS-1252")
     return frame[["SEQN", *columns]]
 
 
